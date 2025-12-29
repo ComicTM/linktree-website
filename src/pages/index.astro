@@ -1,0 +1,103 @@
+---
+import Welcome from '../components/Welcome.astro';
+import Layout from '../layouts/Layout.astro';
+import { Image } from "astro:assets";
+import blood from "../assets/seepingblood.png"
+import profile from "../assets/gitarooman.jpg"
+import romhacking from "../assets/Romhacking.png"
+import rateyourmusic from "../assets/rateyourmusic.png"
+import sweetiepuncher from "../assets/SweetiePuncher.png"
+import sweetiepuncher2 from "../assets/sweetiepuncher2.png"
+import matpatsexsim from "../assets/MatPatSexSim.png"
+import { Icon } from "astro-icon/components";
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+<div class="seepingblood">
+	<Image
+		src={blood}
+		alt="Insert Creepy Blood here"
+		style={{
+			width: "100%",
+			height: "100vh",
+			objectFit: "cover",
+			objectPosition: "center",
+		}}
+	/>
+</div>
+<Layout title='🙏The Comical Site🙏'>
+</Layout>
+<div class="center-square">
+	<div class="square">
+		<div class="imagesquare">
+		<Image
+			class="imageborder"
+			src={profile}
+			alt="Insert Profile Here"
+			width={150}
+		/>
+		</div>
+		<div class="Icons">
+			<a href="mailto:comicaltmemail@gmail.com" class="mail-logo">
+				<Icon name="ic:baseline-mail"/>
+			</a>
+			<a href="https://github.com/ComicTM" class="github-logo">
+				<Icon name="mdi:github"/>
+			</a>
+			<a href="https://x.com/ComicTMM" class="twitter-logo">
+				<Icon name="mdi:twitter"/>
+			</a>
+			<a href="https://discord.gg/p2Mn37K9GY" class="discord-logo">
+				<Icon name="ic:baseline-discord"/>
+			</a>
+			<a href="https://steamcommunity.com/id/jfieoahfoeiahfioejaifoeja/" class="steam-logo">
+				<Icon name="mdi:steam"/>
+			</a>
+			<a href="https://rateyourmusic.com/~ComicTM" class="rateyourmusic-logo">
+				<Image
+					src={rateyourmusic};
+					alt = "rateyourmusic";
+				/>
+			<a href="https://comictm.itch.io/" class="itch-logo">
+				<Icon name="cib:itch-io"/>
+			</a>
+			<a href="https://romhacking.com/user/Comic" class="romhacking-logo">
+				<Image
+					src={romhacking};
+					alt = "Romhacking";
+				/>
+			</a>
+		</div>
+		<div class="projects">
+			<div class="Project_text">
+				Recent Projects:
+			</div>
+			<div class="Recent_Projects_l1">
+				<a href="https://comictm.itch.io/sweetie-puncher" class="recentproject1">
+					<Image
+						src={sweetiepuncher};
+						alt = "Sweetie Puncher";
+					/>
+					<div class="recentproject1-overlay-text">Sweetie Puncher</div>
+				</a>
+				<a href="https://comictm.itch.io/sweetie-puncher-2" class="recentproject2">
+					<Image
+						src={sweetiepuncher2};
+						alt = "Sweetie Puncher 2";
+					/>
+					<div class="recentproject2-overlay-text">Sweetie Puncher Two</div>
+				</a>
+			</div>
+			<div class="Recent_Projects_l2">
+				<a href="https://romhacking.com/hack/matpat-sex-simulator" class="recentproject3">
+					<Image
+						src={matpatsexsim};
+						alt = "Matpat Sex Simulator";
+					/>
+					<div class="recentproject3-overlay-text">Matpat Sex Simulator</div>
+				</a>
+			</div>
+		</div>
+	</div>
+</div>
